@@ -4,6 +4,13 @@ A modern, responsive, and user-friendly password generator built with **HTML, CS
 
 ---
 
+## Live Demo
+
+Click here:  
+**https://password-generator-tan-seven-49.vercel.app/**
+
+---
+
 ## Features
 
 - Generate random secure passwords
